@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Australia Tourism</title>
+  <style>
+    body {
+      margin: 10;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+      background-color: #f9f9f9;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links label {
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .icons {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .icons img {
+      cursor: pointer;
+    }
+
+    .hero-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 30px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .image-gallery,
+    .experience-gallery,
+    .places-gallery,
+    .things-gallery {
+      display: flex;
+      gap: 45px;
+      padding: 50px;
+      overflow-x: auto;
+    }
+
+    .image-gallery img,
+    .experience-gallery img,
+    .places-gallery img,
+    .things-gallery img {
+      width: 350px;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .section-title {
+      color: #180763;
+      padding: 20px;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 15px;
+      padding: 0 20px;
+      flex-wrap: wrap;
+    }
+
+    .button-group button {
+      padding: 8px 16px;
+      cursor: pointer;
+    }
+
+    .half-width-imgs {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .half-width-imgs img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 10px;
+      padding: 20px;
+    }
+
+    .social-grid img {
+      width: 100%;
+      height: auto;
+    }
+
+    footer {
+      background-color: blue;
+      padding: 30px;
+      color: white;
+    }
+
+    .footer-section {
+      margin-bottom: 20px;
+    }
+
+    .footer-section select {
+      padding: 5px;
+    }
+
+    .social-footer img {
+      width: 30px;
+      height: 30px;
+      margin-right: 10px;
+    }
+
+    #load-more {
+      text-align: center;
+      margin: 20px;
+    }
+
+    #load-more button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="../css_task/logo.svg" alt="Logo" height="48" width="105" />
+    <nav class="nav-links">
+      <label>Be Inspired</label>
+      <label>Places to Go</label>
+      <label>Things to Do</label>
+      <label>Plan Your Trip</label>
+    </nav>
+    <div class="icons">
+      <img src="../css_task/dt-icon-map.svg" alt="Map" height="35" width="27" />
+      <img src="../css_task/dt-icon-heart.svg" alt="Favorites" height="35" width="27" />
+      <img src="../css_task/dt-icon-search.svg" alt="Search" height="35" width="27" />
+    </div>
+  </header>
+
+  <div class="hero-banner">
+    <img src="../css_task/desktop.adapt.1920.high.webp" alt="Australia Banner" />
+  </div>
+
+  <section class="image-gallery">
+    <img src="../css_task/au14.webp" alt="Gallery Image" />
+    <img src="../css_task/au15.webp" alt="Gallery Image" />
+    <img src="../css_task/au16.jpg" alt="Gallery Image" />
+    <img src="../css_task/au17.webp" alt="Gallery Image" />
+    <img src="../css_task/au18.jpg" alt="Gallery Image" />
+    
+  </section>
+  <div class="hero-banner">
+    <img src="../css_task/au29.jpeg" alt="image 6"  height="1000" width="550"/>
+  </div>
+
+  <h2 class="section-title">UNMISSABLE EXPERIENCES</h2>
+  <section class="experience-gallery">
+    <img src="../css_task/au19.webp" alt="Experience Image" />
+    <img src="../css_task/au20.webp" alt="Experience Image" />
+    <img src="../css_task/au21.webp" alt="Experience Image" />
+    <img src="../css_task/au22.webp" alt="Experience Image" />
+    <img src="../css_task/au23.jpeg" alt="Experience Image" />
+  </section>
+
+  <h3 class="section-title">TOP PLACES TO GO</h3>
+  <div class="button-group">
+    <button>Popular</button>
+    <button>Beaches</button>
+    <button>Island</button>
+    <button>Country</button>
+    <button>Nature</button>
+    <button>Outback</button>
+  </div>
+
+  <section class="places-gallery">
+    <img src="../css_task/au24.jpeg" alt="Place" />
+    <img src="../css_task/au25.jpeg" alt="Place" />
+    <img src="../css_task/au14.webp" alt="Place" />
+    <img src="../css_task/au15.webp" alt="Place" />
+    <img src="../css_task/au16.jpg" alt="Place" />
+  </section>
+
+  <h2 class="section-title">TOP THINGS TO DO IN AUSTRALIA</h2>
+  <div class="button-group">
+    <button>Popular</button>
+    <button>Nature</button>
+    <button>Culture</button>
+    <button>Adventure</button>
+    <button>Family</button>
+    <button>Relaxation</button>
+    <button>Backpacking</button>
+    <button>Events</button>
+    <button>Food and Drink</button>
+  </div>
+
+  <section class="things-gallery">
+    <img src="../css_task/au17.webp" alt="Thing" />
+    <img src="../css_task/au18.jpg" alt="Thing" />
+    <img src="../css_task/au19.webp" alt="Thing" />
+    <img src="../css_task/au20.webp" alt="Thing" />
+    <img src="../css_task/au21.webp" alt="Thing" />
+  </section>
+
+  <h1 class="section-title">READY TO PLAN A TRIP?</h1>
+
+  <div class="half-width-imgs">
+    <img src="../css_task/au22.webp" alt="Visa info" />
+    <img src="../css_task/au23.jpeg" alt="More info" />
+  </div>
+
+  <h4 class="section-title">INDIA TO AUSTRALIA: VISA AND ENTRY REQUIREMENTS FAQs</h4>
+  <h4 class="section-title" style="text-align: center;">DEALS AND TRAVEL PACKAGES</h4>
+
+  <div class="hero-banner">
+    <img src="../css_task/au24.jpeg" alt="Deals Image" />
+  </div>
+
+  <h1 class="section-title" style="text-align: center;">@AUSTRALIA</h1>
+
+  <section class="social-grid">
+    <img src="../css_task/au25.jpeg" alt="Social 1" />
+    <img src="../css_task/au26.jpeg" alt="Social 2" />
+    <img src="../css_task/au27.jpeg" alt="Social 3" />
+    <img src="../css_task/au28.jpeg" alt="Social 4" />
+    <img src="../css_task/au29.jpeg" alt="Social 5" />
+    <img src="../css_task/au30.jpeg" alt="Social 6" />
+    <img src="../css_task/au31.jpeg" alt="Social 7" />
+  </section>
+
+  <div id="load-more">
+    <button>Load More</button>
+  </div>
+
+  <footer>
+    <div class="footer-section">
+      <img src="../css_task/logo.svg" alt="Logo" width="105" height="48" />
+    </div>
+
+    <div class="footer-section">
+      <p><strong>Acknowledgement of Country</strong></p>
+      <p>We acknowledge the Traditional Aboriginal and Torres Strait Islander Owners of the land, sea and waters of Australia, recognising their custodianship of culture and Country for over 60,000 years.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Change your region and language:</h3>
+      <select>
+        <option>International (English)</option>
+        <option>New Zealand (English)</option>
+        <option>United Kingdom (English)</option>
+        <option>Canada (English)</option>
+        <option>Malaysia (English)</option>
+        <option>Singapore (English)</option>
+        <option>France (Français)</option>
+        <option>Italia (Italiano)</option>
+      </select>
+    </div>
+
+    <div class="footer-section">
+      <h4>Find us on</h4>
+      <div class="social-footer">
+        <a href="https://www.instagram.com/" aria-label="Instagram">
+          <img src="../css_task/insta img.jpeg" alt="Instagram" />
+        </a>
+        <a href="https://www.youtube.com/" aria-label="YouTube">
+          <img src="../css_task/youtube img.jpeg" alt="YouTube" />
+        </a>
+        <a href="https://www.facebook.com/" aria-label="Facebook">
+          <img src="../css_task/facebook img.jpeg" alt="Facebook" />
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h4 style="text-align: center;">
+        Product Disclaimer: Tourism Australia is not the owner, operator, advertiser or promoter of the listed products and services...
+      </h4>
+    </div>
+  </footer>
+
+</body>
+</html>
